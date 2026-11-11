@@ -22,3 +22,7 @@ Home, family keepsakes, Letters, print collections, Creator Lab and a custom 404
 ## Discoverability
 
 Unique titles and descriptions, canonical URLs, image-free sharing metadata, Organization/WebSite structured data, robots.txt and a sitemap. These aid discovery; traffic and search rankings are not guaranteed.
+
+## NewYorican token metadata
+
+For current NewYorican (NYCOQ, formerly NYR) mainnet metadata, see the [metadata status and provenance](tokens/newyorican/mainnet/README.md). The [metadata-v3.json](tokens/newyorican/mainnet/metadata-v3.json) file mirrors the live IPFS document. Versions 1 and 2 remain historical records.
