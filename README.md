@@ -2,6 +2,12 @@
 
 The current website is a welcoming, media-free family studio site, published on GitHub Pages. Jason’s Brooklyn, Bronx, Puerto Rican and Air Force background informs the visible story. Shopping and social links go to the existing C4 accounts.
 
+## Software projects
+
+**Icarus Sky** is a Windows 11 desktop preview for monitoring the home Wi-Fi you manage. Demo mode uses fictional data to show how the dashboard works. Live mode can show local Wi-Fi conditions and domain lookups that reach your configured AdGuard Home resolver.
+
+[Project website and setup guides](https://jasonlugo85.github.io/icarus-sky/) · [GitHub repository](https://github.com/jasonlugo85/icarus-sky) · [Preview 5 download and SHA-256 checksum](https://github.com/jasonlugo85/icarus-sky/releases/tag/v0.1.0-preview.5)
+
 ## Current presentation
 
 - No images, illustration embeds, video demos, galleries or image-based social previews on any public HTML route.
