@@ -1,0 +1,171 @@
+{
+  "title": "NewYorican NYCOQ verification and correction record",
+  "record_type": "dated_read_only_snapshot_not_live_price_feed",
+  "as_of_utc": "2026-12-12T04:43:19.980242+00:00",
+  "as_of_america_new_york": "2026-12-11T23:43:19.980242-05:00",
+  "mint": "BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1",
+  "name": "NewYorican",
+  "symbol": "NYCOQ",
+  "historical_symbol": "NYR",
+  "network": "Solana mainnet-beta",
+  "supply": "1000000",
+  "decimals": 6,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "metadata_mutable": false,
+  "recorded_metadata_update_authority": "6vANPEJEgRKAyn37nJL5pzLA7jyjKpUDX2VJwVXgCFuG",
+  "canonical_metadata_uri": "https://crimson-worried-guan-171.mypinata.cloud/ipfs/bafkreiauzwv4eb7gx7ddccwolh42fnjeximbewsqphb46ywyqst4q7efve",
+  "canonical_metadata_sha256": "14cdabc207e6bfc6310ace59f9a2b524ba18125a5079c3cf62d884a7c87c85a9",
+  "pool": "CrFnt7YUGFL9WAzrFZKMMqMpGoyc7iGYfKh49RUB6SWF",
+  "pool_sol_balance": "0.505550836",
+  "pool_nycoq_balance": "100999.999926",
+  "nycoq_per_sol_pool_mark": "200000",
+  "sol_usd_snapshot": "57.897156830712426",
+  "pool_implied_usd_per_token": "0.00028948578415356213",
+  "implied_full_supply_usd": "289.48578415356213000000",
+  "pool_sol_side_usd": "29.269956037789777439888136",
+  "pool_both_sides_marked_usd": "58.50802021587760454252453838",
+  "lock": {
+    "configuration": "E3VbLFsHhHw3d3pjA3rPSxWVoHNTKCaBkjaY7JWcyiEB",
+    "position": "A4pcVt2V7QESvr949Sb9HuEtg3WYE4BDX8F6eea3cmz6",
+    "type": "Permanent",
+    "locked_at_utc": "2026-11-05T23:23:09+00:00",
+    "observed_active_liquidity_covered_percent": "100",
+    "position_nft_state": "frozen"
+  },
+  "vesting": {
+    "as_of_chain_utc": "2026-12-12T04:41:17+00:00",
+    "finalized_slot": 480474434,
+    "contracts": {
+      "founder": {
+        "metadataAccount": "AsYE9Q3xXGwhNDjDTfpwjWgokvdaesg5jYpwryy7vjTp",
+        "escrowAccount": "PW1tUeGohMRza4qgTb9e1K3Rjcq9kEYCJoYz4hCo8bC",
+        "netDepositedNYCOQ": "100000",
+        "withdrawnNYCOQ": "0",
+        "currentlyClaimableNYCOQ": "0",
+        "unvestedNYCOQ": "100000",
+        "grossEscrowNYCOQ": "100190",
+        "remainingProviderFeeNYCOQ": "190",
+        "periodSeconds": 2626560,
+        "nextScheduledUnlockUTC": "2027-11-04T23:28:33+00:00",
+        "beneficiary": "6vANPEJEgRKAyn37nJL5pzLA7jyjKpUDX2VJwVXgCFuG",
+        "controls": {
+          "cancelable_by_sender": false,
+          "cancelable_by_recipient": false,
+          "transferable_by_sender": false,
+          "transferable_by_recipient": false,
+          "automatic_withdrawal": false,
+          "can_topup": false,
+          "pausable": false,
+          "can_update_rate": false
+        }
+      },
+      "reserve": {
+        "metadataAccount": "AJUkkKHPPpyZJmDACU3pt13BQJ54c5V8XZo9jPmrxhC1",
+        "escrowAccount": "6KVp8C7Ho6vn5uQBzMEBzmrfpQ7ahjEhkvxzEs5jHZSi",
+        "netDepositedNYCOQ": "797295.139296",
+        "withdrawnNYCOQ": "0",
+        "currentlyClaimableNYCOQ": "33220.630804",
+        "unvestedNYCOQ": "764074.508492",
+        "grossEscrowNYCOQ": "798810.00006",
+        "remainingProviderFeeNYCOQ": "1514.860764",
+        "periodSeconds": 2626560,
+        "nextScheduledUnlockUTC": "2027-01-04T23:35:56+00:00",
+        "beneficiary": "6vANPEJEgRKAyn37nJL5pzLA7jyjKpUDX2VJwVXgCFuG",
+        "controls": {
+          "cancelable_by_sender": false,
+          "cancelable_by_recipient": false,
+          "transferable_by_sender": false,
+          "transferable_by_recipient": false,
+          "automatic_withdrawal": false,
+          "can_topup": false,
+          "pausable": false,
+          "can_update_rate": false
+        }
+      }
+    },
+    "net_beneficiary_allocation": "897295.139296",
+    "claimable_unclaimed": "33220.630804",
+    "unvested": "864074.508492",
+    "withdrawn": "0",
+    "gross_escrows": "899000.00006",
+    "unpaid_provider_fee_tokens": "1704.860764"
+  },
+  "distribution": {
+    "funded_token_accounts": 4,
+    "total_token_accounts": 5,
+    "independent_holder_count": null,
+    "issuer_direct_balance": "0.000014",
+    "supply_reconciles": true
+  },
+  "quote_only_estimates": [
+    {
+      "tokens_in": "1000",
+      "sol_out": "0.00489705",
+      "estimated_usd": "0.28352527185784028574330",
+      "retrieved_at_utc": "2026-12-12T04:43:09.258165+00:00",
+      "source_url": "https://api.jup.ag/swap/v2/order?inputMint=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1&outputMint=So11111111111111111111111111111111111111112&amount=1000000000",
+      "router": "metis",
+      "pool": "CrFnt7YUGFL9WAzrFZKMMqMpGoyc7iGYfKh49RUB6SWF",
+      "jupiter_fee_bps": 10,
+      "transaction_created": false,
+      "transaction_submitted": false
+    },
+    {
+      "tokens_in": "10000",
+      "sol_out": "0.045036073",
+      "estimated_usd": "2.607460581520413459343098",
+      "retrieved_at_utc": "2026-12-12T04:43:13.311461+00:00",
+      "source_url": "https://api.jup.ag/swap/v2/order?inputMint=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1&outputMint=So11111111111111111111111111111111111111112&amount=10000000000",
+      "router": "metis",
+      "pool": "CrFnt7YUGFL9WAzrFZKMMqMpGoyc7iGYfKh49RUB6SWF",
+      "jupiter_fee_bps": 10,
+      "transaction_created": false,
+      "transaction_submitted": false
+    },
+    {
+      "tokens_in": "33220.630804",
+      "sol_out": "0.123924423",
+      "estimated_usd": "7.174871753586546070980198",
+      "retrieved_at_utc": "2026-12-12T04:43:16.567140+00:00",
+      "source_url": "https://api.jup.ag/swap/v2/order?inputMint=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1&outputMint=So11111111111111111111111111111111111111112&amount=33220630804",
+      "router": "metis",
+      "pool": "CrFnt7YUGFL9WAzrFZKMMqMpGoyc7iGYfKh49RUB6SWF",
+      "jupiter_fee_bps": 10,
+      "transaction_created": false,
+      "transaction_submitted": false
+    }
+  ],
+  "provider_status": {
+    "blockaid": {
+      "status": "Benign reported by provider on 2026-11-26",
+      "source": "https://newyorican-c4-industries-26.pages.dev/status/",
+      "live_rescan_performed": false
+    },
+    "jupiter_badge_verified": false,
+    "jupiter_indexed_ticker_observed": "NYR",
+    "jupiter_metadata_matches_chain": false,
+    "dexscreener_indexed_pair_returned": false,
+    "geckoterminal_usable_usd_quote_returned": false
+  },
+  "limitations": [
+    "USD amounts are estimates using one dated SOL price.",
+    "Whole-supply marks are not sale proceeds or cash available for withdrawal.",
+    "Swap sizes are independent alternatives, not a sequence of cumulative sales.",
+    "Quotes include the returned routing/platform fee but do not establish wallet-specific network, priority, account or vesting-claim costs.",
+    "No taker wallet was supplied and no transaction was created, signed or submitted.",
+    "The raw Jupiter priceImpact value is not used because NYCOQ lacks a usable indexed USD input price.",
+    "Vesting escrows do not represent independent beneficial owners.",
+    "This checks account states and published source layouts, not deployed program bytecode or a full security audit.",
+    "Missing indexed price or volume is unknown, not zero."
+  ],
+  "sources": {
+    "rpc": "https://api.mainnet-beta.solana.com",
+    "pool": "https://www.orca.so/pools/CrFnt7YUGFL9WAzrFZKMMqMpGoyc7iGYfKh49RUB6SWF",
+    "sol_price": "https://api.jup.ag/price/v3?ids=So11111111111111111111111111111111111111112",
+    "swap_docs": "https://developers.jup.ag/docs/swap",
+    "streamflow_layout": "https://raw.githubusercontent.com/streamflow-finance/js-sdk/06daf1a7d29f7493b2a27f1f81480680c6355ffb/packages/stream/solana/layout.ts",
+    "streamflow_unlock": "https://raw.githubusercontent.com/streamflow-finance/js-sdk/06daf1a7d29f7493b2a27f1f81480680c6355ffb/packages/stream/solana/contractUtils.ts",
+    "orca_lock": "https://raw.githubusercontent.com/orca-so/whirlpools/044d08286c12eff1948b78f8cb692bb9e05ebdcd/programs/whirlpool/src/state/lock_config.rs"
+  }
+}

@@ -4,6 +4,10 @@ NewYorican's current mainnet symbol is **NYCOQ**. Earlier files use the historic
 
 Use [metadata-v3.json](metadata-v3.json) as the canonical repository mirror. It is an exact byte-for-byte copy of the [live IPFS metadata document](https://crimson-worried-guan-171.mypinata.cloud/ipfs/bafkreiauzwv4eb7gx7ddccwolh42fnjeximbewsqphb46ywyqst4q7efve) referenced by the token's on-chain metadata account. The IPFS URL remains the on-chain URI; adding this repository mirror does not change the token.
 
+## December 11, 2026 verification update
+
+The [dated market and vesting verification](market-and-vesting-status.md) updates the current custody and release figures, confirms the permanent LP lock, and documents working Jupiter Swap V2 quote routes. It distinguishes indicative valuation from quoted sale proceeds and preserves the historical metadata records below. The [structured snapshot](verification-2026-12-11.json) contains the exact amounts, observation times and source links.
+
 ## Version status
 
 | File | Status | Contents |
