@@ -146,7 +146,47 @@
     "jupiter_indexed_ticker_observed": "NYR",
     "jupiter_metadata_matches_chain": false,
     "dexscreener_indexed_pair_returned": false,
-    "geckoterminal_usable_usd_quote_returned": false
+    "geckoterminal_usable_usd_quote_returned": false,
+    "jupiter_reviews": {
+      "observed_at_utc": "2026-12-12T04:52:48.485889+00:00",
+      "source_type": "Live public VRFD dashboard and individual submission audit logs, read through browser UI",
+      "metadata_review": {
+        "status": "Rejected",
+        "review_date_displayed": "26 Nov 2026, 00:31",
+        "display_timezone": "not stated",
+        "reason": "Low trading activity",
+        "submitted_displayed": "06 Nov 2026, 01:27",
+        "lane": "standard",
+        "url": "https://verified.jup.ag/tokens/browse?tab=metadata&metadataSearch=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1",
+        "submitted_correct_current_symbol_icon_website_description": true
+      },
+      "verification_review": {
+        "status": "Rejected",
+        "review_date_displayed": "30 Nov 2026, 15:00",
+        "display_timezone": "not stated",
+        "reason": "Below Thresholds",
+        "submitted_displayed": "06 Nov 2026, 01:27",
+        "lane": "standard",
+        "url": "https://verified.jup.ag/tokens/browse?verificationSearch=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1"
+      },
+      "dashboard": {
+        "url": "https://verified.jup.ag/dashboard/BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1",
+        "indexed_symbol": "NYR",
+        "warnings": [
+          "Not Verified",
+          "Low Liquidity",
+          "Low Organic Activity"
+        ],
+        "missing_metadata": [
+          "Website",
+          "X",
+          "Description"
+        ],
+        "likes": 1,
+        "organic_score_displayed": 0
+      },
+      "interpretation": "Existing requests are rejected, not pending. The existing metadata request already contained the correct data. No duplicate request was submitted. Provider review decisions are separate from successful current Swap V2 quotes."
+    }
   },
   "limitations": [
     "USD amounts are estimates using one dated SOL price.",
@@ -166,6 +206,8 @@
     "swap_docs": "https://developers.jup.ag/docs/swap",
     "streamflow_layout": "https://raw.githubusercontent.com/streamflow-finance/js-sdk/06daf1a7d29f7493b2a27f1f81480680c6355ffb/packages/stream/solana/layout.ts",
     "streamflow_unlock": "https://raw.githubusercontent.com/streamflow-finance/js-sdk/06daf1a7d29f7493b2a27f1f81480680c6355ffb/packages/stream/solana/contractUtils.ts",
-    "orca_lock": "https://raw.githubusercontent.com/orca-so/whirlpools/044d08286c12eff1948b78f8cb692bb9e05ebdcd/programs/whirlpool/src/state/lock_config.rs"
+    "orca_lock": "https://raw.githubusercontent.com/orca-so/whirlpools/044d08286c12eff1948b78f8cb692bb9e05ebdcd/programs/whirlpool/src/state/lock_config.rs",
+    "jupiter_metadata_review": "https://verified.jup.ag/tokens/browse?tab=metadata&metadataSearch=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1",
+    "jupiter_verification_review": "https://verified.jup.ag/tokens/browse?verificationSearch=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1"
   }
 }

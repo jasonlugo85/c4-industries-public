@@ -12,6 +12,12 @@ All currently observed active Orca liquidity is in one permanently locked positi
 
 The [project's dated provider record](https://newyorican-c4-industries-26.pages.dev/status/) reports that Blockaid changed its own classification to **Benign on November 26, 2026** and closed that review. This is a dated provider decision, not a new live rescan or a verification badge from every service. Jupiter's public metadata response still shows the historical NYR ticker and older artwork. That indexer display differs from the correct immutable NYCOQ metadata on chain.
 
+## Jupiter review decisions
+
+The live public submission history supersedes earlier pending-status notes. Jupiter rejected the existing **metadata request on November 26, 2026**, with the reason **Low trading activity**. It rejected the **verification request on November 30, 2026**, with the reason **Below Thresholds**. The existing metadata submission already contained the correct NYCOQ ticker, current artwork, website and description. Re-entering those same fields is not a demonstrated remedy for these review decisions.
+
+The dashboard continues to show Not Verified, Low Liquidity and Low Organic Activity warnings. These provider decisions are separate from the successful current Swap V2 quotes. No duplicate application, payment, manufactured trading activity or provider message was made. See the [metadata review audit log](https://verified.jup.ag/tokens/browse?tab=metadata&metadataSearch=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1) and [verification review audit log](https://verified.jup.ag/tokens/browse?verificationSearch=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1). These are dated observations, not a promise that a provider will accept a future request.
+
 ## Indicative valuation and quoted amounts
 
 The verified pool price is **200,000 NYCOQ per SOL** (0.000005 SOL per NYCOQ). At the SOL reference price of about **$57.90** (unrounded $57.89715683 used for the calculations), the pool-implied mark is approximately **$0.0002894858 per token**, giving **$289.49 for the entire 1,000,000-token supply**. This full-supply mark is not a realizable sale value or the owner's cash balance.
@@ -68,7 +74,7 @@ The [read-only quote helper](tools/quote_nycoq_readonly.py) uses standard Python
 python3 tools/quote_nycoq_readonly.py --tokens 1000 10000
 ```
 
-The helper respects Jupiter's documented keyless rate limit. Quote output is temporary evidence, not a promise of future execution. A metadata/display update and a verification badge are separate provider decisions. Existing free requests should be reviewed before another submission; paid Express review is not needed to obtain the quotes above.
+The helper respects Jupiter's documented keyless rate limit. Quote output is temporary evidence, not a promise of future execution. A metadata/display update and a verification badge are separate provider decisions. The existing free requests were reviewed and are rejected for the reasons above; paid Express review is not needed to obtain the quotes above.
 
 ## Primary evidence
 
