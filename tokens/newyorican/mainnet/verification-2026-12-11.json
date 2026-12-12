@@ -1,8 +1,8 @@
 {
   "title": "NewYorican NYCOQ verification and correction record",
   "record_type": "dated_read_only_snapshot_not_live_price_feed",
-  "as_of_utc": "2026-12-12T04:43:19.980242+00:00",
-  "as_of_america_new_york": "2026-12-11T23:43:19.980242-05:00",
+  "as_of_utc": "2026-12-12T04:52:48.485889+00:00",
+  "as_of_america_new_york": "2026-12-11T23:52:48.485889-05:00",
   "mint": "BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1",
   "name": "NewYorican",
   "symbol": "NYCOQ",
@@ -209,5 +209,7 @@
     "orca_lock": "https://raw.githubusercontent.com/orca-so/whirlpools/044d08286c12eff1948b78f8cb692bb9e05ebdcd/programs/whirlpool/src/state/lock_config.rs",
     "jupiter_metadata_review": "https://verified.jup.ag/tokens/browse?tab=metadata&metadataSearch=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1",
     "jupiter_verification_review": "https://verified.jup.ag/tokens/browse?verificationSearch=BW3B9kbJCLcHET2vFN3bbhobPmNsNYqGi7dKMTwASeh1"
-  }
+  },
+  "financial_snapshot_as_of_utc": "2026-12-12T04:43:19.980242+00:00",
+  "financial_snapshot_as_of_america_new_york": "2026-12-11T23:43:19.980242-05:00"
 }

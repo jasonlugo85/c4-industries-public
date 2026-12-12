@@ -1,6 +1,6 @@
 # NewYorican (NYCOQ): market and vesting verification
 
-**Dated check: December 11, 2026, approximately 11:40–11:43 p.m. Eastern.** This is a verification record, not a live price feed. The [machine-readable snapshot](verification-2026-12-11.json) records exact quantities, timestamps and sources.
+**Financial snapshot: December 11, 2026, approximately 11:40–11:43 p.m. Eastern. Provider review history checked at 11:52 p.m. Eastern.** This is a verification record, not a live price feed. The [machine-readable snapshot](verification-2026-12-11.json) records exact quantities, timestamps and sources.
 
 ## Corrected findings
 
@@ -20,7 +20,7 @@ The dashboard continues to show Not Verified, Low Liquidity and Low Organic Acti
 
 ## Indicative valuation and quoted amounts
 
-The verified pool price is **200,000 NYCOQ per SOL** (0.000005 SOL per NYCOQ). At the SOL reference price of about **$57.90** (unrounded $57.89715683 used for the calculations), the pool-implied mark is approximately **$0.0002894858 per token**, giving **$289.49 for the entire 1,000,000-token supply**. This full-supply mark is not a realizable sale value or the owner's cash balance.
+The verified pool price is **200,000 NYCOQ per SOL** (0.000005 SOL per NYCOQ). At the SOL reference price of about **$57.90** (full-precision $57.897156830712426 used for the calculations), the pool-implied mark is approximately **$0.0002894858 per token**, giving **$289.49 for the entire 1,000,000-token supply**. This full-supply mark is not a realizable sale value or the owner's cash balance.
 
 The pool contains **0.505550836 SOL** and **100,999.999926 NYCOQ**. Its SOL side is worth approximately **$29.27** at this reference price. Marking both sides at the pool price gives about **$58.51**, but only the SOL side represents SOL held in that pool. The native pool fee is 1%.
 
@@ -44,7 +44,7 @@ Jupiter returned an unusable USD-based `priceImpact` field while its input-token
 | Still unvested | 100,000.000000 | 764,074.508492 | 864,074.508492 |
 | Gross escrow balance | 100,190.000000 | 798,810.000060 | 899,000.000060 |
 
-The gross escrows include **1,704.860764 NYCOQ of unpaid Streamflow fees**, outside the net beneficiary allocation. Both streams name the same issuer wallet as beneficiary. Four funded token accounts were found, but two are vesting escrows, one is the pool vault and one is issuer dust. This is not evidence of four independent investors. The five accounts, including one zero-balance account, reconcile exactly to the 1,000,000-token supply.
+The gross escrows include **1,704.860764 NYCOQ of unpaid Streamflow fees**, outside the net beneficiary allocation. Both streams name the same issuer wallet as beneficiary, representing approximately 89.73% of total supply as a net allocation. Four funded token accounts were found, but two are vesting escrows, one is the pool vault and one is issuer dust. This is not evidence of four independent investors. The five accounts, including one zero-balance account, reconcile exactly to the 1,000,000-token supply.
 
 - [Founder contract](https://explorer.solana.com/address/AsYE9Q3xXGwhNDjDTfpwjWgokvdaesg5jYpwryy7vjTp): first release November 4, 2027, at 7:28:33 p.m. Eastern Daylight Time.
 - [Reserve contract](https://explorer.solana.com/address/AJUkkKHPPpyZJmDACU3pt13BQJ54c5V8XZo9jPmrxhC1): first installment became claimable December 5, 2026, at 8:59:56 a.m. Eastern Standard Time. The next is January 4, 2027, at 6:35:56 p.m. Eastern Standard Time.
