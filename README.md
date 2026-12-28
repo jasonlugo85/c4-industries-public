@@ -6,7 +6,7 @@ The current website is a welcoming, media-free family studio site, published on 
 
 **Icarus Sky** is a Windows 11 desktop preview for monitoring the home Wi-Fi you manage. Demo mode uses fictional data to show how the dashboard works. Live mode can show local Wi-Fi conditions and domain lookups that reach your configured AdGuard Home resolver.
 
-[Project website and setup guides](https://jasonlugo85.github.io/icarus-sky/) · [GitHub repository](https://github.com/jasonlugo85/icarus-sky) · [Preview 5 download and SHA-256 checksum](https://github.com/jasonlugo85/icarus-sky/releases/tag/v0.1.0-preview.5)
+[Browser demo](https://c4industries26.com/demo/) · [Windows download status](https://c4industries26.com/#download) · [Pro Monthly terms](https://c4industries26.com/#pro) · [Order help](https://c4industries26.com/about/#orders) · [GitHub repository](https://github.com/jasonlugo85/icarus-sky)
 
 ## Current presentation
 
